@@ -1,0 +1,12 @@
+name: RetailSalesDashboard_Rshiny
+title: RetailSalesDashboard_Rshiny
+username: millicent
+account: millicent
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15525429
+bundleId: 10938031
+url: https://millicent.shinyapps.io/RetailSalesDashboard_Rshiny/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
